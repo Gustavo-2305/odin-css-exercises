@@ -1,1 +1,19 @@
-/* Add CSS Styling */
+.std-class {
+    background-color: #F8C8DC;
+    font-family: "Verdana", "DejaVu Sans", "sans-serif";
+}
+
+.std-class.cooler {
+    font-size: 24px;
+}
+
+#main-ID {
+    color: #0000FF;
+    font-size: 36px;
+}
+
+#std-ID {
+    background-color: #00FF88;
+    font-size: 24px;
+    font-weight: bold;
+}
